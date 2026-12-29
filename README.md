@@ -1,17 +1,22 @@
-# KARBAL Drive 3D
+# KARBAL Drive
 
-Jeu de course 3D jouable sur téléphone et ordinateur, fait en Three.js (WebGL) dans un seul fichier `index.html`.
+Jeu de course arcade avec des voitures de luxe, jouable au doigt en quelques secondes sur téléphone et sur ordinateur. Tout tient dans un seul fichier `index.html` (Canvas 2D, aucun moteur 3D, aucun téléchargement hors du site).
 
 ## Jouer
 
-- En ligne : https://abdoulkarimbalde722-jpg.github.io/karbal-drive-3d/
-- Contrôles : flèches gauche/droite pour changer de voie, flèche haut (ou bouton GAZ) pour accélérer. Sur téléphone : boutons tactiles en bas de l'écran.
-- Écran d'accueil et écran de fin, score et meilleur score (enregistré sur l'appareil).
+- En ligne : https://abdoulkarimbalde722-jpg.github.io/karbal-drive/
+- Contrôles : glisse ton doigt n'importe où sur l'écran pour conduire la voiture. Au clavier : flèches gauche/droite (ou A/D, Q/D). Espace/Entrée pour rejouer.
+- Score en mètres, record enregistré sur l'appareil, niveau qui monte tous les 300 m (vitesse et trafic augmentent).
+- Écran d'accueil avec une vitrine de voitures de luxe, écran de fin avec score, record et niveau.
+
+## Voitures
+
+Modèles génériques dessinés en code (aucun logo de marque) : Faucon GT (la voiture du joueur, or), Souverain 900, Aurore S, Monarque V12, Prestige L, Kaiser X, Onyx Noir, Éclipse GT — silhouettes hypercar, supercar, coupé, berline et SUV, avec reflets métalliques, vitrage et feux lumineux.
 
 ## Technique
 
-- Three.js 0.149 via CDN jsDelivr.
-- Style noir et or, pensé mobile d'abord, `prefers-reduced-motion` respecté.
-- Peu de polygones, aucune texture : fluide sur téléphone.
+- Canvas 2D pur, aucun moteur externe : très léger, pensé mobile d'abord.
+- Voitures pré-rendues en images pour rester fluide sur téléphone.
+- Style noir et or KARBAL, `prefers-reduced-motion` respecté (pas de tremblement d'écran).
 
 créé par KARBAL AI
