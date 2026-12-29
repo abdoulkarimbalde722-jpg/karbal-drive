@@ -1,22 +1,25 @@
 # KARBAL Drive
 
-Jeu de course arcade avec des voitures de luxe, jouable au doigt en quelques secondes sur téléphone et sur ordinateur. Tout tient dans un seul fichier `index.html` (Canvas 2D, aucun moteur 3D, aucun téléchargement hors du site).
+Simulation de conduite top-down jouable hors ligne : roule dans une ville, récupère des colis, client VIP ou pièces rares, livre-les et gagne des GNF pour acheter des voitures de luxe.
 
 ## Jouer
 
 - En ligne : https://abdoulkarimbalde722-jpg.github.io/karbal-drive/
-- Contrôles : glisse ton doigt n'importe où sur l'écran pour conduire la voiture. Au clavier : flèches gauche/droite (ou A/D, Q/D). Espace/Entrée pour rejouer.
-- Score en mètres, record enregistré sur l'appareil, niveau qui monte tous les 300 m (vitesse et trafic augmentent).
-- Écran d'accueil avec une vitrine de voitures de luxe, écran de fin avec score, record et niveau.
+- Hors ligne : une fois la page ouverte, le jeu est mis en cache par le service worker et fonctionne sans réseau. Il s'installe aussi comme application (PWA) : « Ajouter à l'écran d'accueil » sur Android ou iPhone.
+- Contrôles : boutons ◀ ▶ pour tourner et FREIN pour ralentir (ou flèches gauche/droite et bas/espace au clavier).
+- Missions variées : Colis, Client VIP (×1,6) et Pièce rare (×1,35), avec un marqueur doré, une flèche de navigation et une distance en mètres.
+- Garage : 8 voitures de luxe à acheter et choisir (de 120 000 à 1 900 000 GNF). L'argent, les voitures achetées, la voiture choisie et le son sont sauvegardés sur l'appareil (localStorage).
+- Son optionnel : moteur et jingles générés en WebAudio, aucun fichier audio externe. Bouton SON/MUET en haut à droite.
 
 ## Voitures
 
-Modèles génériques dessinés en code (aucun logo de marque) : Faucon GT (la voiture du joueur, or), Souverain 900, Aurore S, Monarque V12, Prestige L, Kaiser X, Onyx Noir, Éclipse GT — silhouettes hypercar, supercar, coupé, berline et SUV, avec reflets métalliques, vitrage et feux lumineux.
+Modèles génériques dessinés en code (aucun logo de marque) : Faucon GT (coupé or de départ), Souverain 900, Prestige L, Éclipse GT, Kaiser X (SUV), Monarque V12, Aurore S (hypercar violette), Onyx Noir (hypercar noire).
 
 ## Technique
 
-- Canvas 2D pur, aucun moteur externe : très léger, pensé mobile d'abord.
-- Voitures pré-rendues en images pour rester fluide sur téléphone.
-- Style noir et or KARBAL, `prefers-reduced-motion` respecté (pas de tremblement d'écran).
+- Canvas 2D pur, aucune dépendance réseau ni CDN : tout le jeu tient dans `index.html`.
+- Voitures pré-rendues en images, zoom caméra qui varie avec la vitesse, phares, feux de carrefour, passages piétons, circulation.
+- Style noir et or KARBAL, pensé mobile d'abord, `prefers-reduced-motion` respecté.
+- Fichiers : `index.html`, `manifest.json`, `sw.js`, `icon-192.png`, `icon-512.png`.
 
 créé par KARBAL AI
